@@ -1,0 +1,169 @@
+{
+  "kind": "devtools-signature-report",
+  "libraryVersion": "0.1.0",
+  "registry": "2026.12.0",
+  "generatedAt": "2026-12-05T17:03:24.857Z",
+  "note": "Rows with driver \"cdp\" or \"webdriver\" measure a remotely driven browser. They can confirm that CDP is called out. They cannot confirm that a person opened DevTools. Rows with driver \"none\" are the clean-browser lab.",
+  "summary": {
+    "runs": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "channels": {
+    "devtools": {
+      "chrome 150.0.0.0": {
+        "quiet": 1,
+        "detected": 1
+      }
+    },
+    "cdp": {
+      "chrome 150.0.0.0": {
+        "quiet": 2
+      }
+    },
+    "movement": {
+      "chrome 150.0.0.0": {
+        "quiet": 1,
+        "detected": 1
+      }
+    }
+  },
+  "depth": {
+    "window-delta": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 1,
+        "fired": 1
+      }
+    },
+    "resize-jump": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 1,
+        "fired": 1
+      }
+    },
+    "console-getter": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 1,
+        "fired": 1
+      }
+    },
+    "shortcut": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 2
+      }
+    },
+    "console-timing": {
+      "chrome 150.0.0.0 / macOS": {
+        "off": 2
+      }
+    },
+    "debugger-timing": {
+      "chrome 150.0.0.0 / macOS": {
+        "off": 2
+      }
+    },
+    "webdriver": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 2
+      }
+    },
+    "automation-bindings": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 2
+      }
+    },
+    "prepare-stack": {
+      "chrome 150.0.0.0 / macOS": {
+        "quiet": 2
+      }
+    },
+    "string-error-url": {
+      "chrome 150.0.0.0 / macOS": {
+        "off": 2
+      }
+    },
+    "error-stack-getter": {
+      "chrome 150.0.0.0 / macOS": {
+        "dead": 2
+      }
+    },
+    "element-id-getter": {
+      "chrome 150.0.0.0 / macOS": {
+        "dead": 2
+      }
+    },
+    "tostring-getter": {
+      "chrome 150.0.0.0 / macOS": {
+        "dead": 2
+      }
+    }
+  },
+  "runs": [
+    {
+      "provider": "local-chrome",
+      "driver": "none",
+      "caseId": "closed",
+      "browser": "chrome",
+      "browserVersion": "150.0.0.0",
+      "os": "macOS",
+      "osVersion": null,
+      "pass": true,
+      "mismatches": [],
+      "headline": "DevTools: quiet (coverage partial). CDP: quiet (coverage partial). Movement: quiet (coverage full). Not run: console-timing (off: prints a table into the console); debugger-timing (off: pauses a worker on a debugger statement); string-error-url (off: throws an uncaught error).",
+      "outcome": {
+        "devtools": "quiet",
+        "cdp": "quiet",
+        "movement": "quiet",
+        "movementPattern": "none"
+      },
+      "probes": {
+        "window-delta": "quiet",
+        "resize-jump": "quiet",
+        "console-getter": "quiet",
+        "shortcut": "quiet",
+        "console-timing": "off",
+        "debugger-timing": "off",
+        "webdriver": "quiet",
+        "automation-bindings": "quiet",
+        "prepare-stack": "quiet",
+        "string-error-url": "off",
+        "error-stack-getter": "dead",
+        "element-id-getter": "dead",
+        "tostring-getter": "dead"
+      }
+    },
+    {
+      "provider": "local-chrome",
+      "driver": "none",
+      "caseId": "auto-open-devtools",
+      "browser": "chrome",
+      "browserVersion": "150.0.0.0",
+      "os": "macOS",
+      "osVersion": null,
+      "pass": true,
+      "mismatches": [],
+      "headline": "DevTools: detected (coverage partial). Console rendered a logged object (4 reads for 2 logs). In Chrome that second read is an open DevTools console, docked or not. CDP: quiet (coverage partial). Movement: detected (coverage full). The gap grew 555 px since load (width). The page area lost 555 px (width) while the browser window kept its size. Not run: console-timing (off: prints a table into the console); debugger-timing (off: pauses a worker on a debugger statement); string-error-url (off: throws an uncaught error).",
+      "outcome": {
+        "devtools": "detected",
+        "cdp": "quiet",
+        "movement": "detected",
+        "movementPattern": "gap-grew"
+      },
+      "probes": {
+        "window-delta": "fired",
+        "resize-jump": "fired",
+        "console-getter": "fired",
+        "shortcut": "quiet",
+        "console-timing": "off",
+        "debugger-timing": "off",
+        "webdriver": "quiet",
+        "automation-bindings": "quiet",
+        "prepare-stack": "quiet",
+        "string-error-url": "off",
+        "error-stack-getter": "dead",
+        "element-id-getter": "dead",
+        "tostring-getter": "dead"
+      }
+    }
+  ]
+}

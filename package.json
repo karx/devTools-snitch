@@ -1,0 +1,56 @@
+{
+  "name": "devtools-snitch",
+  "version": "0.1.0",
+  "description": "A signature of DevTools, CDP, and dock-style window movement. Each channel says what was found, or that it could not be judged. Nothing is sent.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kartik Arora (https://github.com/karx)",
+  "homepage": "https://github.com/karx/devTools-snitch#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karx/devTools-snitch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karx/devTools-snitch/issues"
+  },
+  "keywords": [
+    "devtools",
+    "chrome-devtools",
+    "cdp",
+    "browser",
+    "detection"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "files": [
+    "src"
+  ],
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./report": {
+      "import": "./src/report.js",
+      "default": "./src/report.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "prepublishOnly": "npm test",
+    "example": "node examples/read-signature.mjs",
+    "lab:local": "node lab/local-clean.mjs",
+    "lab:browserstack": "node lab/browserstack.mjs",
+    "report": "node lab/report-cli.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.49.0"
+  }
+}
